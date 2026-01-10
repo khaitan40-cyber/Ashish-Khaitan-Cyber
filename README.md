@@ -99,6 +99,23 @@ Note: Some content may be summarized or referenced due to organizational policie
 
 ---
 
+## Interviews with Cybersecurity Professionals
+
+I’ve had the opportunity to learn from experienced cybersecurity professionals and industry leaders. Below are some insightful interviews I’ve conducted or followed:
+
+1. **[From Military to Mentor: Col. Padilla-Taborlupa Empowers Women in STEM](https://www.youtube.com/watch?v=IFaAIMygANg)**  
+   Insights on leadership, mentorship, and empowering women in STEM within the cybersecurity and tech fields.
+
+2. **[From Buzzwords to Billions: Decoding the Cybersecurity Marketing Boom with Florie Lhuillier](https://www.youtube.com/watch?v=7HHuP8GaQMA)**  
+   Understanding how cybersecurity is communicated, marketed, and scaled in modern tech businesses.
+
+3. **[Exclusive Interview: Balaji Kapsikar, Head of Technology & Cyber Risk at Funding Societies Singapore](https://www.youtube.com/watch?v=FJ7AQvZBwE0)**  
+   Discussions on cyber risk management, emerging threats like deepfakes, and aligning technology strategy with security.
+
+> Watching these interviews provides real-world perspectives on cybersecurity challenges, risk management, and career insights from industry leaders.
+
+---
+
 ## Purpose of This Portfolio
 
 This portfolio is intended to:
