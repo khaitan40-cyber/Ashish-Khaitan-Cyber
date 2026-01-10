@@ -92,7 +92,7 @@ Selected cybersecurity articles and research authored as part of my professional
 
 - [Threat Actor Profile: MuddyWater](https://khaitan40.medium.com/threat-actor-profile-muddywater-e0e84527549f)
 - [Threat Actor Profile: NoName057(16)](https://khaitan40.medium.com/threat-actor-profile-noname057-16-e822a820f985)
-itial Access Sales Accelerated Across Australia and New Zealand in 2025](https://cyble.com/blog/australia-new-zealand-initial-access-threats/)
+- [Initial Access Sales Accelerated Across Australia and New Zealand in 2025](https://cyble.com/blog/australia-new-zealand-initial-access-threats/)
 - [The Cyber Express Cybersecurity Profile](https://thecyberexpress.com/dns-crash-cisco-small-business-switches/)
 
 Note: Some content may be summarized or referenced due to organizational policies or NDAs.
