@@ -1,5 +1,4 @@
 # Ashish-Khaitan-Cybersecurity Portfolio
-# Cybersecurity Portfolio
 
 Welcome to my cybersecurity portfolio repository.
 This repository serves as a centralized showcase of my professional experience, research, and practical work in cybersecurity, with a strong focus on offensive security and threat intelligence.
