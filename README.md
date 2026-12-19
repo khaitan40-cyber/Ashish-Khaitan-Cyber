@@ -7,7 +7,7 @@ This repository serves as a centralized showcase of my professional experience, 
 
 ## About Me
 
-I am a Cybersecurity Writer and Researcher with nearly 3 years of professional experience in the cybersecurity field.
+I am a Cybersecurity Writer and Researcher with 5 years of professional experience in the cybersecurity field.
 My work combines hands-on security testing, threat research, and technical writing to identify real-world security risks and clearly communicate their impact.
 
 I specialize in analyzing attack techniques, vulnerabilities, and threat actors, and documenting findings in a technically accurate and practical manner.
